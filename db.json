@@ -1,0 +1,201 @@
+{
+  "university": "Northbridge University",
+  "departments": [
+    {
+      "id": "CS",
+      "name": "Computer Science",
+      "chair": {
+        "name": "Dr. Amelia Grant",
+        "email": "amelia.grant@northbridge.edu"
+      },
+      "courses": [
+        {
+          "id": "CS101",
+          "title": "Introduction to Programming",
+          "credits": 3,
+          "level": "Undergraduate",
+          "instructor": {
+            "name": "Prof. Daniel Reeves",
+            "office": "Tech Building 214",
+            "email": "daniel.reeves@northbridge.edu"
+          },
+          "schedule": {
+            "days": ["Monday", "Wednesday"],
+            "time": "10:00 - 11:30",
+            "room": "TB-105"
+          },
+          "students": [
+            {
+              "id": 1001,
+              "name": "Sarah Kim",
+              "year": 1,
+              "major": "Computer Science"
+            },
+            {
+              "id": 1002,
+              "name": "Michael Lopez",
+              "year": 2,
+              "major": "Software Engineering"
+            }
+          ],
+          "modules": [
+            {
+              "week": 1,
+              "topic": "Variables and Data Types"
+            },
+            {
+              "week": 2,
+              "topic": "Control Structures"
+            },
+            {
+              "week": 3,
+              "topic": "Functions"
+            }
+          ]
+        },
+        {
+          "id": "CS305",
+          "title": "Web Application Development",
+          "credits": 4,
+          "level": "Undergraduate",
+          "instructor": {
+            "name": "Dr. Priya Natarajan",
+            "office": "Tech Building 318",
+            "email": "priya.n@northbridge.edu"
+          },
+          "schedule": {
+            "days": ["Tuesday", "Thursday"],
+            "time": "13:00 - 14:30",
+            "room": "TB-220"
+          },
+          "students": [
+            {
+              "id": 1011,
+              "name": "Ethan Walker",
+              "year": 3,
+              "major": "Computer Science"
+            },
+            {
+              "id": 1012,
+              "name": "Jessica Moore",
+              "year": 3,
+              "major": "Information Technology"
+            }
+          ],
+          "modules": [
+            {
+              "week": 1,
+              "topic": "HTTP and the Web"
+            },
+            {
+              "week": 2,
+              "topic": "Frontend Frameworks"
+            },
+            {
+              "week": 3,
+              "topic": "APIs and Backend Services"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "MUS",
+      "name": "Music",
+      "chair": {
+        "name": "Dr. Leonard Bishop",
+        "email": "leonard.bishop@northbridge.edu"
+      },
+      "courses": [
+        {
+          "id": "MUS110",
+          "title": "Music Theory I",
+          "credits": 3,
+          "level": "Undergraduate",
+          "instructor": {
+            "name": "Prof. Angela Rivera",
+            "office": "Arts Building 102",
+            "email": "angela.rivera@northbridge.edu"
+          },
+          "schedule": {
+            "days": ["Monday", "Wednesday"],
+            "time": "09:00 - 10:15",
+            "room": "AB-201"
+          },
+          "students": [
+            {
+              "id": 2001,
+              "name": "Noah Bennett",
+              "year": 1,
+              "major": "Music Performance"
+            },
+            {
+              "id": 2002,
+              "name": "Olivia Carter",
+              "year": 2,
+              "major": "Music Education"
+            }
+          ],
+          "modules": [
+            {
+              "week": 1,
+              "topic": "Notation and Rhythm"
+            },
+            {
+              "week": 2,
+              "topic": "Major Scales"
+            },
+            {
+              "week": 3,
+              "topic": "Intervals"
+            }
+          ]
+        },
+        {
+          "id": "MUS340",
+          "title": "Jazz Improvisation",
+          "credits": 4,
+          "level": "Undergraduate",
+          "instructor": {
+            "name": "Dr. Marcus Hall",
+            "office": "Arts Building 215",
+            "email": "marcus.hall@northbridge.edu"
+          },
+          "schedule": {
+            "days": ["Friday"],
+            "time": "14:00 - 17:00",
+            "room": "Jazz Studio"
+          },
+          "students": [
+            {
+              "id": 2010,
+              "name": "Tyler Brooks",
+              "year": 3,
+              "major": "Jazz Studies"
+            },
+            {
+              "id": 2011,
+              "name": "Ava Simmons",
+              "year": 4,
+              "major": "Music Performance"
+            }
+          ],
+          "modules": [
+            {
+              "week": 1,
+              "topic": "Blues Improvisation"
+            },
+            {
+              "week": 2,
+              "topic": "Chord-Scale Theory"
+            },
+            {
+              "week": 3,
+              "topic": "Modal Jazz"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
