@@ -1,14 +1,4 @@
-{
-  "university": "Northbridge University",
-  "departments": [
-    {
-      "id": "CS",
-      "name": "Computer Science",
-      "chair": {
-        "name": "Dr. Amelia Grant",
-        "email": "amelia.grant@northbridge.edu"
-      },
-      "courses": [
+[
         {
           "id": "CS101",
           "title": "Introduction to Programming",
@@ -196,6 +186,3 @@
           ]
         }
       ]
-    }
-  ]
-}
